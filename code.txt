@@ -1,0 +1,26 @@
+class ListNode:
+    def __init__(self,Value,Next=None):
+        self.Value = Value
+        self.Next = Next
+
+class LinkedList:
+    def __init__(self,Head=None):
+        self.Head = Head
+
+def PrintList(List):
+    CurrentPointer = List.Head
+
+    while CurrentPointer != None:
+        print(CurrentPointer.Value, end=" ")
+        CurrentPointer = CurrentPointer.next
+
+b = ListNode("B")
+g = ListNode("G")
+j = ListNode("J")
+b.Next = g
+g.Next = j
+items = LinkedList(b)
+
+print(items)
+
+print("", items.Head.Value)
